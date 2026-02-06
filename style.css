@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    width: 100%;
+    height: 60px;
+}
+nav{
+    font-family: "Boldonse", system-ui;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    background-color: rgba(125, 244, 244, 0.858);
+    width: 100%;
+    height: 60px;
+    position: fixed;
+}
+li{
+    display: flex;
+}
+ul{
+    display: flex;
+    gap: 40px;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+}
+.left-box{
+    width: 200px;
+    border: 3px solid black;
+}
+.mainright img{
+    border-radius: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: 50px;
+    box-shadow: 12px 15px 20px black;
+}
+.mainleft{
+    margin-top: 50px;
+}
+.hello{
+    display: flex;
+    font-size: xx-large;
+    font-family: "Boldonse", system-ui;
+    background-image: url(data:image/jpeg;base64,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);
+    background-size: cover;
+    width: 100%;
+    height: 650px;
+    color: rgb(0, 26, 255);
+    gap: 300px;
+    text-shadow: 2px 3px 3px rgb(0, 0, 0);
+}
+button{
+    width: 200px;
+    height: 70px;
+    border: 0;
+    border-radius: 40px;
+    background-color: blue;
+    box-shadow: 12px 12px 21px darkblue;
+}
+i{
+    width: 30px;
+}
+button a{
+    color: white;
+    text-decoration: none;
+    font-size: larger;
+}
+#about{
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    height: 500px;
+    background-color: rgba(125, 244, 244, 0.858);
+    align-items: center;
+}
+#about img{
+    margin-left: 150px;
+    margin-top: 20px;
+    border-radius: 20px;
+    width: 300px;
+    height: 350px;
+}
+.right{
+    width: 500px;
+    margin-top: 50px;
+}
+.email{
+    color: rgb(0, 21, 255);
+}
+#Email{
+    display: flex;
+    gap: 10px;
+}
+#place{
+    display: flex;
+    gap: 10px;
+}
+.right h1{
+    font-family: "Boldonse", system-ui;
+    font-size: larger;
+}
+#skills{
+    width: 100%;
+    height: 600px;
+    background-color: darkblue;
+}
+#skills h1{
+    color: white;
+    align-self: center;
+    padding-left: 550px;
+    padding-top: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.programebi{
+    width: 80%;
+    height: 400px;
+    background-color: rgb(3, 3, 67);
+    margin-left: 120px;
+    margin-top: 40px;
+    border-radius: 20px;
+    gap: 20px;
+}
+.programa{
+    width: 160px;
+    height: 120px;
+    background-color: black;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin: 20px;
+    color: white;
+    align-items: center;
+    align-content: center;
+}
+.programa img{
+    width: 45px;
+    height: 50px;
+    margin-left: 50px;
+    margin-top: 25px;
+}
+.programa b{
+    margin-left: 50px;
+    margin-top: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.gamefroot{
+        width: 160px;
+        height: 120px;
+        background-color: black;
+        border-radius: 20px;
+        margin-left: 20px;
+        margin: 20px;
+        color: white;
+        align-items: center;
+        align-content: center;
+}
+.gamefroot img{
+    width: 50px;
+    height: 50px;
+    margin-left: 50px;
+    margin-top: 25px;
+}
+.gamefroot b{
+    margin-left: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.rigi1{
+    display: flex;
+}
+.rigi2{
+    display: flex;
+}
+.programa a{
+    text-decoration: none;
+    color: white;
+}
+.gamefroot a{
+    text-decoration: none;
+    color: white;
+}
+#raviswavle{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 88, 230, 0.701);
+}
+#raviswavle h1{
+    color:rgb(255, 192, 114);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 60px;
+}
+#raviswavle h2{
+    color: rgb(255, 255, 255);
+}
